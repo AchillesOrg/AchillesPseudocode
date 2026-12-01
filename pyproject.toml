@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "achilles-pseudocode"
+version = "0.1.0"
+description = "AchillesPseudocode (KA-Pseudo): zero-dependency executable pseudocode language, step-tracer, and Python compiler for educational algorithms"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ka-pseudo = "achilles_pseudocode.cli:main"
+apsc = "achilles_pseudocode.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["achilles_pseudocode*"]

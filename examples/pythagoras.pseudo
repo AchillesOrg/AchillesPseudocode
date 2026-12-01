@@ -1,0 +1,13 @@
+// Pythagorean Theorem: calculate the hypotenuse of a right triangle
+FUNCTION hypotenuse(a, b)
+    SET sum_squares TO a ^ 2 + b ^ 2
+    RETURN SQRT(sum_squares)
+ENDFUNCTION
+
+SET side_a TO 3
+SET side_b TO 4
+SET side_c TO hypotenuse(side_a, side_b)
+
+OUTPUT "Side a =", side_a
+OUTPUT "Side b =", side_b
+OUTPUT "Hypotenuse c =", side_c

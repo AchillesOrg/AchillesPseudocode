@@ -1,0 +1,28 @@
+// Binary Search on a sorted 0-based array
+FUNCTION binary_search(arr, target)
+    low <- 0
+    high <- LENGTH(arr) - 1
+
+    WHILE low <= high DO
+        mid <- (low + high) DIV 2
+        IF arr[mid] = target THEN
+            RETURN mid
+        ELSE IF arr[mid] < target THEN
+            low <- mid + 1
+        ELSE
+            high <- mid - 1
+        ENDIF
+    ENDWHILE
+
+    RETURN -1
+ENDFUNCTION
+
+SET numbers TO [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]
+SET target TO 23
+SET index TO binary_search(numbers, target)
+
+IF index <> -1 THEN
+    OUTPUT "Found", target, "at index", index
+ELSE
+    OUTPUT target, "was not found in the array"
+ENDIF

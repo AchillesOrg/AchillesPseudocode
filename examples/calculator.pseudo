@@ -1,0 +1,44 @@
+// School-style Calculator supporting +, -, *, /, DIV, MOD, and ^
+FUNCTION calculate(a, op, b)
+    IF op = "+" THEN
+        RETURN a + b
+    ELSE IF op = "-" THEN
+        RETURN a - b
+    ELSE IF op = "*" THEN
+        RETURN a * b
+    ELSE IF op = "/" THEN
+        IF b = 0 THEN
+            RETURN "Error: cannot divide by zero"
+        ENDIF
+        RETURN a / b
+    ELSE IF op = "DIV" THEN
+        IF b = 0 THEN
+            RETURN "Error: cannot divide by zero"
+        ENDIF
+        RETURN a DIV b
+    ELSE IF op = "MOD" THEN
+        IF b = 0 THEN
+            RETURN "Error: cannot divide by zero"
+        ENDIF
+        RETURN a MOD b
+    ELSE IF op = "^" THEN
+        RETURN a ^ b
+    ELSE
+        RETURN "Error: unknown operator"
+    ENDIF
+ENDFUNCTION
+
+PROCEDURE show_calculation(a, op, b)
+    result <- calculate(a, op, b)
+    OUTPUT a, op, b, "=", result
+ENDPROCEDURE
+
+OUTPUT "=== Achilles Calculator ==="
+CALL show_calculation(12, "+", 8)
+CALL show_calculation(25, "-", 9)
+CALL show_calculation(6, "*", 7)
+CALL show_calculation(45, "/", 9)
+CALL show_calculation(17, "DIV", 5)
+CALL show_calculation(17, "MOD", 5)
+CALL show_calculation(2, "^", 10)
+CALL show_calculation(10, "/", 0)
