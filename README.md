@@ -1,4 +1,4 @@
-<img src="assets/logo.svg" alt="AchillesPseudocode logo" width="72" height="72" />
+<img src="assets/logo.svg" alt="AchillesPseudocode logo" width="128" height="128" />
 
 # AchillesPseudocode (`ka-pseudo` / `apsc`)
 
