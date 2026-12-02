@@ -30,6 +30,12 @@ PYTHONPATH=. python3 -m achilles_pseudocode.cli run examples/binary_search.pseud
 
 ---
 
+## Quick Install
+
+```sh
+curl -fsSL https://hub.mandrusia.tech/AchillesOrg/AchillesPseudocode/raw/main/install.sh | sh
+```
+
 ## Quick Start
 
 ### 1. Run a `.pseudo` algorithm
