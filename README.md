@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="AchillesPseudocode logo" width="72" height="72" />
+
 # AchillesPseudocode (`ka-pseudo` / `apsc`)
 
 > **Executable pseudocode that reads almost exactly like a school algorithm.**
